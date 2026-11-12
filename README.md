@@ -12,7 +12,7 @@ Static site: no framework, hosts anywhere (GitHub Pages, Vercel, Netlify).
 ## Editing
 - **Settings** (phone numbers, email, form endpoint, booking link, socials): `assets/js/config.js`
 - **Page content**: `src/*.html`, then run `python3 build.py` to regenerate the pages
-- **Header, footer, page titles, accent colour** (`ACCENT = "burgundy"` or `"green"`): `build.py`
+- **Header, footer, page titles**: `build.py`
 - **Styles**: `assets/css/site.css`
 
 Search the `src/` folder for `TODO` to find every placeholder that still needs real content

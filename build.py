@@ -8,7 +8,6 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).parent
 SITE_URL = "https://maylays.com/"
-ACCENT = "burgundy"  # "burgundy" or "green"
 
 # (source body, output path, nav key, title, description, extra scripts)
 PAGES = [
@@ -42,8 +41,8 @@ PAGES = [
 NAV = [("work", "work/", "Work"), ("services", "index.html#services", "Services"),
        ("tools", "tools/", "Free tools"), ("about", "about/", "About"), ("contact", "contact/", "Contact")]
 
-FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141416'/%3E"
-           "%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23{c}'/%3E%3C/svg%3E")
+FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F1112'/%3E"
+           "%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23ffffff'/%3E%3C/svg%3E")
 
 JSON_LD = """<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"MAYLAYS LLC","url":"%s","telephone":"+1-619-617-0439",
@@ -61,28 +60,6 @@ def link(root, href):
 LOCAL_INDEX = True  # link to folder/index.html so pages also open straight from disk
 
 
-def scene(uid):
-    """Dusk-over-the-dunes artwork used behind heroes and call-to-action bands."""
-    return f"""<svg class="scene-art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="sky{uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131116"/><stop offset=".34" stop-color="#3a1423"/><stop offset=".6" stop-color="#8f2f3c"/><stop offset=".84" stop-color="#d9825c"/><stop offset="1" stop-color="#f0bf8a"/></linearGradient>
-    <radialGradient id="glow{uid}"><stop offset="0" stop-color="#ffd9a6" stop-opacity=".75"/><stop offset=".35" stop-color="#ffb07a" stop-opacity=".32"/><stop offset="1" stop-color="#ffb07a" stop-opacity="0"/></radialGradient>
-    <linearGradient id="d1{uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b85a4c"/><stop offset="1" stop-color="#5a1f2b"/></linearGradient>
-    <linearGradient id="d2{uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a2a34"/><stop offset="1" stop-color="#2c1119"/></linearGradient>
-    <linearGradient id="d3{uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#42171f"/><stop offset="1" stop-color="#190d12"/></linearGradient>
-    <linearGradient id="fade{uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141416" stop-opacity="0"/><stop offset="1" stop-color="#141416" stop-opacity=".92"/></linearGradient>
-  </defs>
-  <rect width="1600" height="640" fill="url(#sky{uid})"/>
-  <g fill="#f3f0ea"><circle cx="210" cy="90" r="1.4" opacity=".7"/><circle cx="520" cy="150" r="1.1" opacity=".5"/><circle cx="930" cy="70" r="1.3" opacity=".6"/><circle cx="1290" cy="130" r="1.1" opacity=".5"/><circle cx="1460" cy="60" r="1.5" opacity=".6"/><circle cx="700" cy="40" r="1" opacity=".5"/></g>
-  <circle cx="920" cy="560" r="330" fill="url(#glow{uid})"/>
-  <circle cx="920" cy="560" r="64" fill="#ffe2b8"/>
-  <path d="M0 600C200 540 420 520 640 570S1000 640 1200 560S1500 520 1600 560V900H0Z" fill="url(#d1{uid})"/>
-  <path d="M0 680C180 640 380 600 620 660S980 760 1240 660S1500 620 1600 650V900H0Z" fill="url(#d2{uid})"/>
-  <path d="M0 760C260 700 520 720 760 780S1180 830 1600 730V900H0Z" fill="url(#d3{uid})"/>
-  <path d="M0 846C300 796 700 852 1000 862S1400 824 1600 852V900H0Z" fill="#141416"/>
-  <rect y="600" width="1600" height="300" fill="url(#fade{uid})"/>
-</svg>"""
-
 
 def render(src, out, key, title, desc, scripts):
     depth = out.count("/")
@@ -91,15 +68,12 @@ def render(src, out, key, title, desc, scripts):
     for k, href, _ in NAV:
         body = body.replace("{{%s}}" % k, link(root, href))
     body = body.replace("{{home}}", root + "index.html")
-    body = body.replace("{{scene}}", scene("a"))
-    body = body.replace('<section class="page-hero grain">', '<section class="page-hero grain">' + scene("a"))
-    body = body.replace('<section class="cta-band grain">', '<section class="cta-band grain">' + scene("b"))
     nav = "\n".join(
         '      <li><a href="%s"%s>%s</a></li>' % (link(root, href), ' aria-current="page"' if k == key else "", label)
         for k, href, label in NAV)
     canonical = SITE_URL + ("" if out == "index.html" else out.replace("index.html", ""))
-    accent_attr = ' data-accent="green"' if ACCENT == "green" else ""
-    fav = FAVICON.format(c="1f5a44" if ACCENT == "green" else "982a3d")
+    accent_attr = ""
+    fav = FAVICON
     script_tags = "\n".join('<script src="%s%s"></script>' % (root, s) for s in ["assets/js/config.js", "assets/js/site.js"] + scripts)
     html = f"""<!DOCTYPE html>
 <html lang="en"{accent_attr}>
@@ -116,11 +90,11 @@ def render(src, out, key, title, desc, scripts):
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{SITE_URL}assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#141416">
+<meta name="theme-color" content="#0F1112">
 <link rel="icon" type="image/svg+xml" href="{fav}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}assets/css/site.css">
 {JSON_LD if key == "home" else ""}
 </head>
@@ -128,7 +102,7 @@ def render(src, out, key, title, desc, scripts):
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="site-header">
   <nav class="site-nav wrap" aria-label="Primary">
-    <a class="logo" href="{root}index.html">MAYLAYS</a>
+    <a class="logo" href="{root}index.html"><i>May</i>lays</a>
     <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="nav-links">
 {nav}
@@ -144,7 +118,7 @@ def render(src, out, key, title, desc, scripts):
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="logo" href="{root}index.html">MAYLAYS</a>
+        <a class="logo" href="{root}index.html"><i>May</i>lays</a>
         <p>Social, web and launches for brands in the Gulf and beyond.</p>
       </div>
       <div>
