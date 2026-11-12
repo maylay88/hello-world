@@ -86,6 +86,23 @@
     });
   });
 
+  /* hero brief picker */
+  var chips = document.querySelectorAll('#brief-chips .chip');
+  var briefGo = document.getElementById('brief-go');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      document.getElementById('brief-line').textContent = chip.getAttribute('data-line');
+      briefGo.href = briefGo.href.split('?')[0] + '?service=' + encodeURIComponent(chip.getAttribute('data-service'));
+    });
+  });
+  /* preselect the service passed from another page */
+  var svcSelect = document.getElementById('cf-service');
+  if (svcSelect) {
+    var wanted = new URLSearchParams(location.search).get('service');
+    if (wanted) Array.prototype.forEach.call(svcSelect.options, function (o) { if (o.textContent === wanted) svcSelect.value = o.value; });
+  }
+
   /* contact form */
   var form = document.getElementById('contact-form');
   if (form) {

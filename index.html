@@ -42,40 +42,49 @@
   </nav>
 </header>
 <main id="main">
-<section class="hero grain">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
+<section class="scene-hero">
+  <div class="scene grain">
+    <svg class="scene-art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="skya" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131116"/><stop offset=".34" stop-color="#3a1423"/><stop offset=".6" stop-color="#8f2f3c"/><stop offset=".84" stop-color="#d9825c"/><stop offset="1" stop-color="#f0bf8a"/></linearGradient>
+    <radialGradient id="glowa"><stop offset="0" stop-color="#ffd9a6" stop-opacity=".75"/><stop offset=".35" stop-color="#ffb07a" stop-opacity=".32"/><stop offset="1" stop-color="#ffb07a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="d1a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b85a4c"/><stop offset="1" stop-color="#5a1f2b"/></linearGradient>
+    <linearGradient id="d2a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a2a34"/><stop offset="1" stop-color="#2c1119"/></linearGradient>
+    <linearGradient id="d3a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#42171f"/><stop offset="1" stop-color="#190d12"/></linearGradient>
+    <linearGradient id="fadea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141416" stop-opacity="0"/><stop offset="1" stop-color="#141416" stop-opacity=".92"/></linearGradient>
+  </defs>
+  <rect width="1600" height="640" fill="url(#skya)"/>
+  <g fill="#f3f0ea"><circle cx="210" cy="90" r="1.4" opacity=".7"/><circle cx="520" cy="150" r="1.1" opacity=".5"/><circle cx="930" cy="70" r="1.3" opacity=".6"/><circle cx="1290" cy="130" r="1.1" opacity=".5"/><circle cx="1460" cy="60" r="1.5" opacity=".6"/><circle cx="700" cy="40" r="1" opacity=".5"/></g>
+  <circle cx="920" cy="560" r="330" fill="url(#glowa)"/>
+  <circle cx="920" cy="560" r="64" fill="#ffe2b8"/>
+  <path d="M0 600C200 540 420 520 640 570S1000 640 1200 560S1500 520 1600 560V900H0Z" fill="url(#d1a)"/>
+  <path d="M0 680C180 640 380 600 620 660S980 760 1240 660S1500 620 1600 650V900H0Z" fill="url(#d2a)"/>
+  <path d="M0 760C260 700 520 720 760 780S1180 830 1600 730V900H0Z" fill="url(#d3a)"/>
+  <path d="M0 846C300 796 700 852 1000 862S1400 824 1600 852V900H0Z" fill="#141416"/>
+  <rect y="600" width="1600" height="300" fill="url(#fadea)"/>
+</svg>
+    <div class="scene-inner">
       <p class="eyebrow">Digital partner for Gulf brands</p>
       <h1 class="h-display">Social, web and launches for brands that need to <em>look the part.</em></h1>
-      <p class="lede">We run your social channels, build your website and landing pages, and keep every post, page and reply on-brand. One team, one point of contact, in English and Arabic.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="contact/index.html#book">Book a call</a>
-        <a class="btn btn-ghost" href="work/index.html">See our work</a>
-      </div>
-      <div class="hero-meta">
-        <span>Reply within one business day</span>
-        <span>Ongoing or per-project</span>
-      </div>
-    </div>
-    <div class="desk" aria-hidden="true">
-      <div class="d-browser">
-        <div class="d-bar"><i></i><i></i><i></i></div>
-        <div class="d-page">
-          <b>Waterfront plots,<br>ready to build.</b>
-          <div class="d-l"></div><div class="d-l s"></div>
-          <div class="d-cta"></div>
-          <div class="d-tiles"><i></i><i></i><i></i></div>
+      <p class="lede">We run your social channels, build your website and keep every post, page and reply on-brand. One team, in English and Arabic.</p>
+      <div class="glass brief">
+        <p class="brief-title">What do you need help with?</p>
+        <div class="chips" id="brief-chips" role="group" aria-label="Choose a service">
+          <button type="button" class="chip" aria-pressed="true" data-service="Social media management" data-line="We plan, create and publish your posts. You approve everything first.">Social media</button>
+          <button type="button" class="chip" aria-pressed="false" data-service="Website or landing page" data-line="A fast, credible site or landing page that brings in enquiries.">Website</button>
+          <button type="button" class="chip" aria-pressed="false" data-service="Creative and content" data-line="Campaign creative and pages for a product, branch or project launch.">A launch</button>
+          <button type="button" class="chip" aria-pressed="false" data-service="Property and land marketing" data-line="Listings, brochures and partner packs written for serious buyers.">Property marketing</button>
+          <button type="button" class="chip" aria-pressed="false" data-service="Not sure yet" data-line="Tell us the goal and we will suggest where to start.">Not sure yet</button>
+        </div>
+        <div class="brief-row">
+          <span id="brief-line">We plan, create and publish your posts. You approve everything first.</span>
+          <a class="btn btn-primary btn-sm" id="brief-go" href="contact/index.html?service=Social%20media%20management">Start a brief →</a>
         </div>
       </div>
-      <div class="d-phone">
-        <div class="p-head"><i></i><u></u></div>
-        <div class="p-post"><b>Now open<br>in Riyadh</b></div>
-        <div class="p-row"><i></i><i></i><i></i></div>
-      </div>
-      <div class="d-report">
-        <small>Monthly report</small>
-        <div class="d-bars"><i style="height:35%"></i><i style="height:48%"></i><i style="height:44%"></i><i style="height:62%"></i><i style="height:78%"></i><i style="height:100%"></i></div>
-      </div>
+    </div>
+    <div class="scene-foot">
+      <p class="scene-claim">Your brand, seen the way it deserves.</p>
+      <p>From Dubai to Riyadh and beyond: one accountable partner for social, web and creative, with reports your leadership can read in minutes.</p>
     </div>
   </div>
 </section>
@@ -87,7 +96,7 @@
   <div><b>1 business day</b><span>Our reply time on every enquiry</span></div>
 </div>
 
-<section class="band band--tight">
+<section class="band band--stone band--tight">
   <div class="wrap stack">
     <p class="eyebrow">Brands we work with</p>
     <!-- TODO: replace each placeholder with a client logo image: <img src="assets/img/clients/NAME.svg" alt="Client name"> -->
@@ -102,7 +111,7 @@
   </div>
 </section>
 
-<section class="band band--stone" id="services">
+<section class="band" id="services">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">What we do</p>
@@ -110,43 +119,58 @@
       <p class="lede">Pick one service or hand us the lot. Either way you get one team that knows your brand and one person to call.</p>
     </div>
     <div class="grid grid-3">
-      <article class="card card--hover reveal">
+      <article class="glow-card g-wine reveal">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
         <h3 class="h-card">Social media management</h3>
         <p>We plan, write, design and publish your posts so your channels stay active and on-brand.</p>
-        <ul class="ticks"><li>Monthly content calendar</li><li>Posts, reels and stories</li><li>Approval before anything goes live</li></ul>
+        <a class="go" href="contact/index.html?service=Social%20media%20management">Ask about this →</a>
       </article>
-      <article class="card card--hover reveal">
+      <article class="glow-card g-amber reveal">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>
         <h3 class="h-card">Creative and content</h3>
-        <p>Campaign ideas, graphics, short video and captions made for each platform.</p>
-        <ul class="ticks"><li>Campaign concepts</li><li>Static and short-form assets</li><li>Arabic and English versions</li></ul>
+        <p>Campaign ideas, graphics, short video and captions made for each platform, in Arabic and English.</p>
+        <a class="go" href="contact/index.html?service=Creative%20and%20content">Ask about this →</a>
       </article>
-      <article class="card card--hover reveal">
+      <article class="glow-card g-rose reveal">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span>
         <h3 class="h-card">Community and reputation</h3>
         <p>We answer comments and messages in your brand's voice and flag what needs your attention.</p>
-        <ul class="ticks"><li>Inbox and comment replies</li><li>Clear escalation rules</li><li>Tone guidelines for your team</li></ul>
+        <a class="go" href="contact/index.html?service=Social%20media%20management">Ask about this →</a>
       </article>
-      <article class="card card--hover reveal">
+      <article class="glow-card g-plum reveal">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01"/></svg></span>
         <h3 class="h-card">Websites and landing pages</h3>
         <p>Fast, credible pages for launches, lead capture and company updates, on phone and desktop.</p>
-        <ul class="ticks"><li>Company and campaign sites</li><li>Lead forms that reach your inbox</li><li>Built to load quickly</li></ul>
+        <a class="go" href="contact/index.html?service=Website%20or%20landing%20page">Ask about this →</a>
       </article>
-      <article class="card card--hover reveal">
+      <article class="glow-card g-sand reveal">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5M3 17l9 5 9-5"/></svg></span>
         <h3 class="h-card">Brand systems</h3>
         <p>Templates, naming and approval steps so every team and office ships work that looks like one company.</p>
-        <ul class="ticks"><li>Post and document templates</li><li>Brand rules people can follow</li><li>Simple approval flow</li></ul>
+        <a class="go" href="contact/index.html?service=Brand%20systems">Ask about this →</a>
       </article>
-      <article class="card card--hover reveal">
+      <article class="glow-card g-clay reveal">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span>
         <h3 class="h-card">Property and land marketing</h3>
         <p>Listings, brochure pages and partner packs written for serious buyers.</p>
-        <ul class="ticks"><li>Listing pages and brochures</li><li>Investor and partner packs</li><li>Enquiry funnels</li></ul>
+        <a class="go" href="contact/index.html?service=Property%20and%20land%20marketing">Ask about this →</a>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="band band--stone">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2 class="h-section">From first call to live in <em>four steps.</em></h2>
+    </div>
+    <ol class="steps">
+      <li><h3 class="h-card">Discovery call</h3><p>A short call about your brand, audience, channels and what is not working today.</p></li>
+      <li><h3 class="h-card">90-day plan</h3><p>You get a written plan: what we deliver, when, and how often we review it together.</p></li>
+      <li><h3 class="h-card">Build and publish</h3><p>We create, you approve, we publish. Nothing goes live without your sign-off.</p></li>
+      <li><h3 class="h-card">Report</h3><p>A short report your leadership can read in minutes, with what to do next.</p></li>
+    </ol>
   </div>
 </section>
 
@@ -168,21 +192,6 @@
   </div>
 </section>
 
-<section class="band band--surface">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">How it works</p>
-      <h2 class="h-section">From first call to live in <em>four steps.</em></h2>
-    </div>
-    <ol class="steps">
-      <li><h3 class="h-card">Discovery call</h3><p>A short call about your brand, audience, channels and what is not working today.</p></li>
-      <li><h3 class="h-card">90-day plan</h3><p>You get a written plan: what we deliver, when, and how often we review it together.</p></li>
-      <li><h3 class="h-card">Build and publish</h3><p>We create, you approve, we publish. Nothing goes live without your sign-off.</p></li>
-      <li><h3 class="h-card">Report</h3><p>A short report your leadership can read in minutes, with what to do next.</p></li>
-    </ol>
-  </div>
-</section>
-
 <section class="band band--stone">
   <div class="wrap">
     <div class="section-head section-head--split">
@@ -194,9 +203,9 @@
       <a class="text-link" href="tools/index.html">All free tools</a>
     </div>
     <div class="grid grid-3">
-      <a class="card reveal" href="tools/whatsapp-link.html"><span class="tag">Most used</span><h3 class="h-card">WhatsApp link + QR maker</h3><p>A click-to-chat link and QR code with your message already typed.</p><span class="go">Open tool →</span></a>
-      <a class="card reveal" href="tools/content-calendar.html"><span class="tag">Planning</span><h3 class="h-card">Content calendar generator</h3><p>A 30-day posting plan for your channels, ready to download.</p><span class="go">Open tool →</span></a>
-      <a class="card reveal" href="tools/image-resizer.html"><span class="tag">Design</span><h3 class="h-card">Social image resizer</h3><p>Crop one image to the right size for every platform.</p><span class="go">Open tool →</span></a>
+      <a class="card tool-card g-wine reveal" href="tools/whatsapp-link.html"><div class="art"><span class="glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM18 18h3v3h-3z"/></svg>wa.me/971501234567</span></div><div class="body"><span class="tag">Most used</span><h3 class="h-card">WhatsApp link + QR maker</h3><p>A click-to-chat link and QR code with your message already typed.</p><span class="go">Open tool →</span></div></a>
+      <a class="card tool-card g-amber reveal" href="tools/content-calendar.html"><div class="art"><span class="glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Thu · Reel · Proof</span></div><div class="body"><span class="tag">Planning</span><h3 class="h-card">Content calendar generator</h3><p>A 30-day posting plan for your channels, ready for Excel or Sheets.</p><span class="go">Open tool →</span></div></a>
+      <a class="card tool-card g-plum reveal" href="tools/image-resizer.html"><div class="art"><span class="glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v16h16M2 6h16v16"/></svg>1080 × 1350 px</span></div><div class="body"><span class="tag">Design</span><h3 class="h-card">Social image resizer</h3><p>Crop one image to the right size for every platform.</p><span class="go">Open tool →</span></div></a>
     </div>
   </div>
 </section>
@@ -234,7 +243,25 @@
   </div>
 </section>
 
-<section class="cta-band grain">
+<section class="cta-band grain"><svg class="scene-art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="skyb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131116"/><stop offset=".34" stop-color="#3a1423"/><stop offset=".6" stop-color="#8f2f3c"/><stop offset=".84" stop-color="#d9825c"/><stop offset="1" stop-color="#f0bf8a"/></linearGradient>
+    <radialGradient id="glowb"><stop offset="0" stop-color="#ffd9a6" stop-opacity=".75"/><stop offset=".35" stop-color="#ffb07a" stop-opacity=".32"/><stop offset="1" stop-color="#ffb07a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="d1b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b85a4c"/><stop offset="1" stop-color="#5a1f2b"/></linearGradient>
+    <linearGradient id="d2b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a2a34"/><stop offset="1" stop-color="#2c1119"/></linearGradient>
+    <linearGradient id="d3b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#42171f"/><stop offset="1" stop-color="#190d12"/></linearGradient>
+    <linearGradient id="fadeb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141416" stop-opacity="0"/><stop offset="1" stop-color="#141416" stop-opacity=".92"/></linearGradient>
+  </defs>
+  <rect width="1600" height="640" fill="url(#skyb)"/>
+  <g fill="#f3f0ea"><circle cx="210" cy="90" r="1.4" opacity=".7"/><circle cx="520" cy="150" r="1.1" opacity=".5"/><circle cx="930" cy="70" r="1.3" opacity=".6"/><circle cx="1290" cy="130" r="1.1" opacity=".5"/><circle cx="1460" cy="60" r="1.5" opacity=".6"/><circle cx="700" cy="40" r="1" opacity=".5"/></g>
+  <circle cx="920" cy="560" r="330" fill="url(#glowb)"/>
+  <circle cx="920" cy="560" r="64" fill="#ffe2b8"/>
+  <path d="M0 600C200 540 420 520 640 570S1000 640 1200 560S1500 520 1600 560V900H0Z" fill="url(#d1b)"/>
+  <path d="M0 680C180 640 380 600 620 660S980 760 1240 660S1500 620 1600 650V900H0Z" fill="url(#d2b)"/>
+  <path d="M0 760C260 700 520 720 760 780S1180 830 1600 730V900H0Z" fill="url(#d3b)"/>
+  <path d="M0 846C300 796 700 852 1000 862S1400 824 1600 852V900H0Z" fill="#141416"/>
+  <rect y="600" width="1600" height="300" fill="url(#fadeb)"/>
+</svg>
   <div class="wrap">
     <div>
       <h2 class="h-section">Tell us what you are building.</h2>
