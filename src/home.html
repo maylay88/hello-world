@@ -1,6 +1,6 @@
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Maylays · Digital partner for Gulf brands</p>
+    <p class="live-chip">Taking on new brands now</p>
     <h1 class="h-display" data-rise><i>Maylays.</i> Your brand, run like it means business</h1>
     <p class="lede">We run your social channels, build your website and landing pages, and keep every post, page and reply on-brand. One team, one point of contact, in English and Arabic.</p>
     <div class="actions">
@@ -11,7 +11,16 @@
   </div>
 </section>
 
-<section class="band" id="services">
+<div class="numbers" aria-label="Maylays in numbers">
+  <div><b><span data-count="7">7</span></b><span>Services under one roof</span></div>
+  <div><b><span data-count="90">90</span><sup>DAYS</sup></b><span>Written plan before we start</span></div>
+  <div><b><span data-count="4">4</span></b><span>Steps from call to live</span></div>
+  <div><b><span data-count="2">2</span></b><span>Languages: English + Arabic</span></div>
+  <div><b><span data-count="1">1</span><sup>DAY</sup></b><span>Business day to reply</span></div>
+</div>
+<div class="marquee" aria-label="Sectors we work in"><div class="marquee-track"><span>Energy and infrastructure</span><span>Healthcare and med-tech</span><span>Property and land</span><span>Professional services</span><span>Hospitality and retail</span><span>Family offices and holdings</span></div></div>
+
+<section class="band" id="services" style="padding-top:clamp(64px,9vw,120px)">
   <div class="wrap">
     <div class="section-head section-head--center">
       <p class="eyebrow">01 — What we run with you</p>
@@ -194,16 +203,111 @@
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="free-tools">
   <div class="wrap">
     <div class="section-head section-head--split">
-      <div class="stack"><p class="eyebrow">04 — Free tools</p><h2 class="h-section">Use our tools. <i>No sign-up.</i></h2><p class="lede">The helpers we use on client work. They run in your browser and we never see your data.</p></div>
+      <div class="stack"><p class="eyebrow">04 — Free tools</p><h2 class="h-section">5 free tools. <i>0 sign-ups.</i></h2><p class="lede">The helpers we use on client work, free for anyone. They run in your browser, so we never see your data. Try one right here.</p></div>
       <a class="text-link" href="{{tools}}">All free tools →</a>
     </div>
-    <div class="grid grid-3">
-      <a class="card tool-card" href="{{root}}tools/whatsapp-link.html"><div class="art"><span class="glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM18 18h3v3h-3z"/></svg>wa.me/971501234567</span></div><div class="body"><span class="tag">Most used</span><h3 class="h-card">WhatsApp link + QR maker</h3><p>A click-to-chat link and QR code with your message already typed.</p><span class="go">Open tool →</span></div></a>
-      <a class="card tool-card" href="{{root}}tools/content-calendar.html"><div class="art"><span class="glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Thu · Reel · Proof</span></div><div class="body"><span class="tag">Planning</span><h3 class="h-card">Content calendar generator</h3><p>A 30-day posting plan for your channels, ready for Excel or Sheets.</p><span class="go">Open tool →</span></div></a>
-      <a class="card tool-card" href="{{root}}tools/image-resizer.html"><div class="art"><span class="glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v16h16M2 6h16v16"/></svg>1080 × 1350 px</span></div><div class="body"><span class="tag">Design</span><h3 class="h-card">Social image resizer</h3><p>Crop one image to the right size for every platform.</p><span class="go">Open tool →</span></div></a>
+    <div class="tools-split">
+      <div class="quick">
+        <span class="live-chip">Try it now</span>
+        <h3 class="h-card">Make a WhatsApp link in <i>5 seconds</i></h3>
+        <div class="field-row">
+          <div class="field"><label for="q-cc">Country</label><select id="q-cc"><option value="971">UAE (+971)</option><option value="966">Saudi Arabia (+966)</option><option value="974">Qatar (+974)</option><option value="965">Kuwait (+965)</option><option value="1">US (+1)</option></select></div>
+          <div class="field"><label for="q-num">Your number</label><input id="q-num" type="tel" inputmode="tel" value="50 123 4567" autocomplete="off"></div>
+        </div>
+        <div class="out" id="q-out"></div>
+        <div class="actions"><button class="btn btn-primary btn-sm" type="button" id="q-copy">Copy link</button><a class="btn btn-ghost btn-sm" href="{{root}}tools/whatsapp-link.html">Add a message + QR code →</a></div>
+        <p class="hint">The number shown is an example. Type yours.</p>
+      </div>
+      <div class="tool-rows">
+        <a class="tool-row" href="{{root}}tools/whatsapp-link.html"><span class="num">01</span><span><b>WhatsApp link + QR maker</b><small>Click-to-chat link and print-ready QR code.</small></span><span class="arrow">→</span></a>
+        <a class="tool-row" href="{{root}}tools/content-calendar.html"><span class="num">02</span><span><b>Content calendar generator</b><small>A 30-day posting plan for up to 6 channels.</small></span><span class="arrow">→</span></a>
+        <a class="tool-row" href="{{root}}tools/image-resizer.html"><span class="num">03</span><span><b>Social image resizer</b><small>13 ready sizes for 7 platforms.</small></span><span class="arrow">→</span></a>
+        <a class="tool-row" href="{{root}}tools/utm-builder.html"><span class="num">04</span><span><b>UTM link builder</b><small>See which post or ad brought each visitor.</small></span><span class="arrow">→</span></a>
+        <a class="tool-row" href="{{root}}tools/roi-calculator.html"><span class="num">05</span><span><b>Ad budget + ROI calculator</b><small>Clicks, enquiries and return in AED, SAR or USD.</small></span><span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TODO: DRAFT PRICES AND QUANTITIES. Confirm or change every number in this section before launch. -->
+<section class="band" id="pricing">
+  <div class="wrap">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">05 — Pricing</p>
+      <h2 class="h-section">Clear prices. <i>Pick a tab.</i></h2>
+      <p class="lede">Choose what you need and see exactly what is included.</p>
+      <div class="tabs" role="tablist" aria-label="Pricing by service">
+        <span class="tab-ink" aria-hidden="true"></span>
+        <button class="tab" role="tab" id="pt-social" aria-controls="pp-social" aria-selected="true">Social media</button>
+        <button class="tab" role="tab" id="pt-web" aria-controls="pp-web" aria-selected="false" tabindex="-1">Website</button>
+        <button class="tab" role="tab" id="pt-launch" aria-controls="pp-launch" aria-selected="false" tabindex="-1">Launch / property</button>
+        <button class="tab" role="tab" id="pt-full" aria-controls="pp-full" aria-selected="false" tabindex="-1">Full partner</button>
+      </div>
+    </div>
+    <div class="price-box">
+      <div class="price-panel" role="tabpanel" id="pp-social" aria-labelledby="pt-social">
+        <div class="price-main">
+          <p class="label">Monthly</p>
+          <h3 class="h-card">Social media, run for you</h3>
+          <p class="price">from AED <b data-count="4500">4,500</b> / month</p>
+          <p class="muted">We plan, create and publish your content on 2 channels and answer your audience. You approve everything first.</p>
+          <ul class="price-facts"><li><b>12</b><span>posts / month</span></li><li><b>8</b><span>stories</span></li><li><b>2</b><span>reels</span></li><li><b>2</b><span>channels</span></li></ul>
+          <div class="actions"><a class="btn btn-primary" href="{{contact}}?service=Social%20media%20management">Start social →</a></div>
+        </div>
+        <div class="price-side">
+          <p class="label">What you get</p>
+          <ol class="points"><li><b>01</b><span>Monthly content calendar, sent for approval 7 days ahead</span></li><li><b>02</b><span>12 designed posts, 8 stories and 2 short videos</span></li><li><b>03</b><span>Replies to comments and messages within 1 business day</span></li><li><b>04</b><span>1 monthly report and 1 review call</span></li></ol>
+          <p class="price-note">Final quote after a short discovery call, agreed before anything starts.</p>
+        </div>
+      </div>
+      <div class="price-panel" role="tabpanel" id="pp-web" aria-labelledby="pt-web" hidden>
+        <div class="price-main">
+          <p class="label">One-off project</p>
+          <h3 class="h-card">A website that brings enquiries</h3>
+          <p class="price">from AED <b data-count="9000">9,000</b> one-off</p>
+          <p class="muted">A fast, credible site or landing page, written, designed and built for phone and desktop.</p>
+          <ul class="price-facts"><li><b>5</b><span>pages</span></li><li><b>3</b><span>weeks</span></li><li><b>2</b><span>revision rounds</span></li><li><b>1</b><span>enquiry form</span></li></ul>
+          <div class="actions"><a class="btn btn-primary" href="{{contact}}?service=Website%20or%20landing%20page">Start a website →</a></div>
+        </div>
+        <div class="price-side">
+          <p class="label">What you get</p>
+          <ol class="points"><li><b>01</b><span>Up to 5 pages, copy included</span></li><li><b>02</b><span>Live in 3 weeks from approved brief</span></li><li><b>03</b><span>Enquiry form that lands in your inbox</span></li><li><b>04</b><span>Arabic version available as an add-on</span></li></ol>
+          <p class="price-note">Final quote after a short discovery call, agreed before anything starts.</p>
+        </div>
+      </div>
+      <div class="price-panel" role="tabpanel" id="pp-launch" aria-labelledby="pt-launch" hidden>
+        <div class="price-main">
+          <p class="label">Per launch</p>
+          <h3 class="h-card">Launch or property campaign</h3>
+          <p class="price">from AED <b data-count="7500">7,500</b> / launch</p>
+          <p class="muted">Everything one launch needs: a page, a brochure and the posts to announce it.</p>
+          <ul class="price-facts"><li><b>1</b><span>landing page</span></li><li><b>1</b><span>brochure</span></li><li><b>10</b><span>launch posts</span></li><li><b>2</b><span>weeks</span></li></ul>
+          <div class="actions"><a class="btn btn-primary" href="{{contact}}?service=Property%20and%20land%20marketing">Plan a launch →</a></div>
+        </div>
+        <div class="price-side">
+          <p class="label">What you get</p>
+          <ol class="points"><li><b>01</b><span>1 launch or listing page with enquiry form</span></li><li><b>02</b><span>1 brochure or partner pack as PDF</span></li><li><b>03</b><span>10 launch posts and stories</span></li><li><b>04</b><span>Ready in 2 weeks from approved brief</span></li></ol>
+          <p class="price-note">Final quote after a short discovery call, agreed before anything starts.</p>
+        </div>
+      </div>
+      <div class="price-panel" role="tabpanel" id="pp-full" aria-labelledby="pt-full" hidden>
+        <div class="price-main">
+          <p class="label">Monthly</p>
+          <h3 class="h-card">Your full digital partner</h3>
+          <p class="price">from AED <b data-count="12000">12,000</b> / month</p>
+          <p class="muted">Social, web care, creative and reporting together, with one person who knows your brand.</p>
+          <ul class="price-facts"><li><b>20</b><span>posts / month</span></li><li><b>3</b><span>channels</span></li><li><b>4</b><span>reels</span></li><li><b>2</b><span>review calls</span></li></ul>
+          <div class="actions"><a class="btn btn-primary" href="{{contact}}?service=Not%20sure%20yet">Talk to us →</a></div>
+        </div>
+        <div class="price-side">
+          <p class="label">What you get</p>
+          <ol class="points"><li><b>01</b><span>Everything in Social media, on 3 channels</span></li><li><b>02</b><span>Website updates and 1 new landing page per quarter</span></li><li><b>03</b><span>Campaign creative in English and Arabic</span></li><li><b>04</b><span>Priority replies and 2 review calls a month</span></li></ol>
+          <p class="price-note">Final quote after a short discovery call, agreed before anything starts.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -211,7 +315,7 @@
 <section class="band">
   <div class="wrap stack">
     <div class="section-head section-head--center" style="margin-bottom:28px">
-      <p class="eyebrow">05 — Who we work with</p>
+      <p class="eyebrow">06 — Who we work with</p>
       <h2 class="h-section">Trusted by teams that <i>can't</i> look average</h2>
     </div>
     <!-- TODO: replace each placeholder with a client logo image: <img src="assets/img/clients/NAME.svg" alt="Client name"> -->
@@ -219,10 +323,6 @@
       <div class="ph ph-logo">Client logo</div><div class="ph ph-logo">Client logo</div><div class="ph ph-logo">Client logo</div>
       <div class="ph ph-logo">Client logo</div><div class="ph ph-logo">Client logo</div><div class="ph ph-logo">Client logo</div>
     </div>
-    <ul class="sector-list" aria-label="Sectors we work in" style="justify-content:center">
-      <li>Energy and infrastructure</li><li>Healthcare and med-tech</li><li>Property and land</li>
-      <li>Professional services</li><li>Hospitality and retail</li><li>Family offices and holdings</li>
-    </ul>
     <!-- TODO: replace with real testimonials (quote, name, role, company) -->
     <div class="grid grid-3" style="margin-top:28px">
       <figure class="card"><blockquote class="quote">“Client quote goes here.”</blockquote><figcaption class="quote-by">Name · Role · Company</figcaption></figure>
@@ -235,7 +335,7 @@
 <section class="band">
   <div class="wrap split">
     <div class="stack">
-      <p class="eyebrow">06 — Questions</p>
+      <p class="eyebrow">07 — Questions</p>
       <h2 class="h-section">Before you <i>get in touch</i></h2>
       <p class="lede">Not answered here? <a class="text-link" href="{{contact}}">Ask us directly</a></p>
     </div>

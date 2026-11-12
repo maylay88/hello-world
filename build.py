@@ -39,7 +39,7 @@ PAGES = [
 ]
 
 NAV = [("work", "work/", "Work"), ("services", "index.html#services", "Services"),
-       ("tools", "tools/", "Free tools"), ("about", "about/", "About"), ("contact", "contact/", "Contact")]
+       ("tools", "tools/", "Free tools"), ("pricing", "index.html#pricing", "Pricing"), ("about", "about/", "About"), ("contact", "contact/", "Contact")]
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F1112'/%3E"
            "%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23ffffff'/%3E%3C/svg%3E")
@@ -100,6 +100,7 @@ def render(src, out, key, title, desc, scripts):
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<div id="scroll-bar" aria-hidden="true"></div>
 <header class="site-header" id="site-header">
   <nav class="site-nav wrap" aria-label="Primary">
     <a class="logo" href="{root}index.html"><i>May</i>lays</a>

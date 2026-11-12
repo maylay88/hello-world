@@ -127,7 +127,7 @@
         w.animate([{ opacity: 0, transform: 'translateY(0.45em)' }, { opacity: 1, transform: 'none' }], { duration: 900, delay: 60 + i * 55, easing: ease, fill: 'backwards' });
       });
     }
-    var units = Array.prototype.slice.call(document.querySelectorAll('.lab, main .card, .steps, .cta-band .wrap, .tool, .tool-cta'));
+    var units = Array.prototype.slice.call(document.querySelectorAll('.lab, main .card, .steps, .cta-band .wrap, .tool, .tool-cta, .numbers, .quick, .tool-rows, .price-box'));
     var prep = new Map();
     units.forEach(function (u) {
       prep.set(u, Array.prototype.map.call(u.querySelectorAll('.draw'), function (p) {
@@ -157,6 +157,90 @@
       }, { threshold: 0.12 });
       units.forEach(function (u) { labIO.observe(u); });
     } else { units.forEach(function (u) { draw(u, 0); }); }
+  }
+
+  /* ===== effects ===== */
+  var noMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bar = document.getElementById('scroll-bar');
+  if (bar) {
+    var onScroll = function () {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+    };
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+  document.addEventListener('pointermove', function (e) {
+    var el = e.target.closest && e.target.closest('.card, .lab, .panel, .steps, .price-box');
+    if (!el) return;
+    var r = el.getBoundingClientRect();
+    el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, { passive: true });
+  document.querySelectorAll('.marquee-track').forEach(function (t) { t.innerHTML += t.innerHTML; });
+
+  function countUp(el) {
+    var target = +el.getAttribute('data-count');
+    if (noMotion || !window.requestAnimationFrame) { el.textContent = target.toLocaleString('en-US'); return; }
+    var t0 = null, dur = target > 100 ? 1100 : 800;
+    (function step(ts) {
+      if (!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = Math.round(target * e).toLocaleString('en-US');
+      if (k < 1) requestAnimationFrame(step);
+    })(performance.now());
+  }
+  if ('IntersectionObserver' in window) {
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        seen.unobserve(e.target);
+        if (e.target.hasAttribute('data-count')) countUp(e.target); else e.target.classList.add('is-on');
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll('.numbers [data-count], .steps li').forEach(function (el) { seen.observe(el); });
+  } else { document.querySelectorAll('.steps li').forEach(function (el) { el.classList.add('is-on'); }); }
+
+  /* pricing tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs .tab'));
+  var ink = document.querySelector('.tab-ink');
+  function moveInk(tab) { if (ink) { ink.style.width = tab.offsetWidth + 'px'; ink.style.transform = 'translateX(' + tab.offsetLeft + 'px)'; } }
+  function selectTab(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute('aria-controls'));
+      panel.hidden = !on;
+      if (on) {
+        if (!noMotion && panel.animate) panel.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'cubic-bezier(.2,.7,.2,1)' });
+        panel.querySelectorAll('[data-count]').forEach(countUp);
+      }
+    });
+    moveInk(tab); if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { selectTab(tab); });
+    tab.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') selectTab(tabs[(i + 1) % tabs.length], true);
+      if (e.key === 'ArrowLeft') selectTab(tabs[(i - 1 + tabs.length) % tabs.length], true);
+    });
+  });
+  if (tabs.length) {
+    var place = function () { moveInk(tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0]); };
+    place(); window.addEventListener('resize', place);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+  }
+
+  /* quick WhatsApp link maker on the home page */
+  var qNum = document.getElementById('q-num');
+  if (qNum) {
+    var qCc = document.getElementById('q-cc'), qOut = document.getElementById('q-out'), qLink = '';
+    var qBuild = function () {
+      var d = qNum.value.replace(/\D/g, '').replace(/^0+/, '');
+      qLink = d ? 'https://wa.me/' + qCc.value + d : '';
+      qOut.textContent = qLink || 'Type your number to create the link.';
+    };
+    qNum.addEventListener('input', qBuild); qCc.addEventListener('input', qBuild); qBuild();
+    document.getElementById('q-copy').addEventListener('click', function () { if (qLink) window.MAYLAYS_COPY(qLink, this); });
   }
 
   /* preselect the service passed from another page */
