@@ -1,0 +1,38 @@
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / Image resizer</p>
+    <h1 class="h-display">Social image sizes and <em>resizer</em></h1>
+    <p class="lede">Upload an image, pick a platform, adjust the crop and download. Your image never leaves your device.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <h2>Image and size</h2>
+        <div class="field"><label for="rs-file">Your image</label><input id="rs-file" type="file" accept="image/*"><span class="hint">Until you upload one, a sample image is shown.</span></div>
+        <div class="field"><label for="rs-preset">Platform and format</label><select id="rs-preset"></select></div>
+        <div class="field"><label for="rs-zoom">Zoom</label><input id="rs-zoom" type="range" min="100" max="300" value="100"></div>
+        <div class="field-row">
+          <div class="field"><label for="rs-x">Move left / right</label><input id="rs-x" type="range" min="0" max="100" value="50"></div>
+          <div class="field"><label for="rs-y">Move up / down</label><input id="rs-y" type="range" min="0" max="100" value="50"></div>
+        </div>
+        <div class="field"><label for="rs-type">File type</label><select id="rs-type"><option value="image/jpeg">JPG (smaller file, best for photos)</option><option value="image/png">PNG (sharper text and logos)</option></select></div>
+      </div>
+      <div class="panel">
+        <h2 id="rs-title">Preview</h2>
+        <canvas class="preview-canvas" id="rs-canvas" width="1080" height="1080"></canvas>
+        <div class="actions"><button class="btn btn-primary btn-sm" type="button" id="rs-dl">Download image</button></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:24px">
+      <h2>Size guide</h2>
+      <div class="table-wrap"><table><thead><tr><th>Platform</th><th>Format</th><th class="num">Size (px)</th><th class="num">Ratio</th></tr></thead><tbody id="rs-guide"></tbody></table></div>
+      <p class="hint">Platforms change their recommended sizes from time to time. These are widely used safe sizes.</p>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Need a full set of on-brand templates?</h2><p>We design post, story and ad templates your team can reuse.</p></div>
+      <a class="btn btn-primary" href="{{contact}}#book">Book a call</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp link and QR code maker | MAYLAYS</title>
+<meta name="description" content="Create a click-to-chat WhatsApp link and a QR code with a pre-filled message. Free, no sign-up.">
+<link rel="canonical" href="https://maylays.com/tools/whatsapp-link.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAYLAYS">
+<meta property="og:title" content="WhatsApp link and QR code maker | MAYLAYS">
+<meta property="og:description" content="Create a click-to-chat WhatsApp link and a QR code with a pre-filled message. Free, no sign-up.">
+<meta property="og:url" content="https://maylays.com/tools/whatsapp-link.html">
+<meta property="og:image" content="https://maylays.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141416">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141416'/%3E%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23982a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="site-header">
+  <nav class="site-nav wrap" aria-label="Primary">
+    <a class="logo" href="../index.html">MAYLAYS</a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../work/index.html">Work</a></li>
+      <li><a href="../index.html#services">Services</a></li>
+      <li><a href="../tools/index.html" aria-current="page">Free tools</a></li>
+      <li><a href="../about/index.html">About</a></li>
+      <li><a href="../contact/index.html">Contact</a></li>
+      <li class="nav-cta-mobile"><a class="btn btn-primary" href="../contact/index.html#book">Book a call</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta-bar" href="../contact/index.html#book">Book a call</a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / WhatsApp link + QR</p>
+    <h1 class="h-display">WhatsApp link and <em>QR code</em> maker</h1>
+    <p class="lede">Enter your number and a message. Customers tap the link or scan the code and land in a chat with you, message already typed.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <h2>Your details</h2>
+        <div class="field-row">
+          <div class="field"><label for="wa-cc">Country</label>
+            <select id="wa-cc">
+              <option value="971">UAE (+971)</option><option value="966">Saudi Arabia (+966)</option><option value="974">Qatar (+974)</option>
+              <option value="965">Kuwait (+965)</option><option value="973">Bahrain (+973)</option><option value="968">Oman (+968)</option>
+              <option value="20">Egypt (+20)</option><option value="962">Jordan (+962)</option><option value="1">US / Canada (+1)</option>
+              <option value="44">UK (+44)</option><option value="">Other (type full number)</option>
+            </select>
+          </div>
+          <div class="field"><label for="wa-num">WhatsApp number</label><input id="wa-num" type="tel" inputmode="tel" value="50 123 4567" autocomplete="off"><span class="hint">Without the country code or leading 0.</span></div>
+        </div>
+        <div class="field"><label for="wa-msg">Pre-filled message (optional)</label><textarea id="wa-msg">Hello, I would like to know more about your services.</textarea></div>
+        <p class="hint">The number shown is an example. Replace it with yours.</p>
+      </div>
+      <div class="panel">
+        <h2>Your link</h2>
+        <div class="out" id="wa-out"></div>
+        <div class="actions">
+          <button class="btn btn-primary btn-sm" type="button" id="wa-copy">Copy link</button>
+          <a class="btn btn-ghost btn-sm" id="wa-test" href="#" target="_blank" rel="noopener noreferrer">Test it</a>
+        </div>
+        <h2>Your QR code</h2>
+        <div class="qr-box"><canvas id="wa-qr" width="880" height="880" aria-label="QR code for your WhatsApp link"></canvas></div>
+        <div class="actions"><button class="btn btn-ghost btn-sm" type="button" id="wa-dl">Download QR (PNG)</button></div>
+        <p class="hint">Print-ready at 880 px. Test the code with your phone camera before printing.</p>
+      </div>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Want WhatsApp to bring in more enquiries?</h2><p>We set up click-to-chat ads, auto-replies and landing pages that turn views into conversations.</p></div>
+      <a class="btn btn-primary" href="../contact/index.html#book">Book a call</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html">MAYLAYS</a>
+        <p>Social, web and launches for brands in the Gulf and beyond.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../work/index.html">Work</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Free tools</h4>
+        <ul>
+          <li><a href="../tools/whatsapp-link.html">WhatsApp link + QR</a></li>
+          <li><a href="../tools/content-calendar.html">Content calendar</a></li>
+          <li><a href="../tools/image-resizer.html">Image resizer</a></li>
+          <li><a href="../tools/utm-builder.html">UTM builder</a></li>
+          <li><a href="../tools/roi-calculator.html">ROI calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="#" data-wa="Hi Maylays, I would like to talk about a project.">WhatsApp</a></li>
+          <li><a href="tel:+16196170439">(619) 617-0439</a></li>
+          <li><a href="../contact/index.html#book">Book a call</a></li>
+        </ul>
+        <ul data-socials style="margin-top:9px"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MAYLAYS LLC. All rights reserved.</span>
+      <span>Digital presence, executed with care.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/vendor/qrcode.js"></script>
+<script src="../assets/js/tools/whatsapp.js"></script>
+</body>
+</html>

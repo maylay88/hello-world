@@ -1,0 +1,45 @@
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / UTM builder</p>
+    <h1 class="h-display"><em>UTM link</em> builder</h1>
+    <p class="lede">Add tracking tags to a link so Google Analytics shows exactly which post, ad or email sent each visitor.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <h2>Campaign details</h2>
+        <div class="field"><label for="utm-url">Page you are sending people to</label><input id="utm-url" type="url" value="https://example.com/offer" placeholder="https://yoursite.com/page"></div>
+        <div class="field-row">
+          <div class="field"><label for="utm-source">Source</label><input id="utm-source" type="text" value="instagram" list="utm-sources"><span class="hint">Where the link lives.</span>
+            <datalist id="utm-sources"><option value="instagram"><option value="linkedin"><option value="tiktok"><option value="facebook"><option value="x"><option value="snapchat"><option value="whatsapp"><option value="google"><option value="newsletter"></datalist></div>
+          <div class="field"><label for="utm-medium">Medium</label><input id="utm-medium" type="text" value="social" list="utm-mediums"><span class="hint">The type of traffic.</span>
+            <datalist id="utm-mediums"><option value="social"><option value="paid_social"><option value="cpc"><option value="email"><option value="qr"><option value="referral"></datalist></div>
+        </div>
+        <div class="field"><label for="utm-campaign">Campaign name</label><input id="utm-campaign" type="text" value="ramadan_offer"><span class="hint">Spaces become underscores, everything goes lowercase.</span></div>
+        <div class="field-row">
+          <div class="field"><label for="utm-content">Content (optional)</label><input id="utm-content" type="text" placeholder="e.g. story_video_1"></div>
+          <div class="field"><label for="utm-term">Term (optional)</label><input id="utm-term" type="text" placeholder="paid keyword"></div>
+        </div>
+        <p class="hint">The values shown are examples. Replace them with yours.</p>
+      </div>
+      <div class="panel">
+        <h2>Your tracking link</h2>
+        <div class="out" id="utm-out"></div>
+        <p class="form-status err" id="utm-err" hidden></p>
+        <div class="actions">
+          <button class="btn btn-primary btn-sm" type="button" id="utm-copy">Copy link</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="utm-save">Save to my list</button>
+        </div>
+        <h2>Saved links</h2>
+        <ul class="history" id="utm-history"></ul>
+        <p class="hint" id="utm-empty">Links you save are kept on this device only.</p>
+      </div>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Not sure what your numbers are telling you?</h2><p>We set up tracking and send reports your leadership can read in minutes.</p></div>
+      <a class="btn btn-primary" href="{{contact}}#book">Book a call</a>
+    </div>
+  </div>
+</section>

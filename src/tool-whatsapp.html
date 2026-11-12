@@ -1,0 +1,45 @@
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / WhatsApp link + QR</p>
+    <h1 class="h-display">WhatsApp link and <em>QR code</em> maker</h1>
+    <p class="lede">Enter your number and a message. Customers tap the link or scan the code and land in a chat with you, message already typed.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <h2>Your details</h2>
+        <div class="field-row">
+          <div class="field"><label for="wa-cc">Country</label>
+            <select id="wa-cc">
+              <option value="971">UAE (+971)</option><option value="966">Saudi Arabia (+966)</option><option value="974">Qatar (+974)</option>
+              <option value="965">Kuwait (+965)</option><option value="973">Bahrain (+973)</option><option value="968">Oman (+968)</option>
+              <option value="20">Egypt (+20)</option><option value="962">Jordan (+962)</option><option value="1">US / Canada (+1)</option>
+              <option value="44">UK (+44)</option><option value="">Other (type full number)</option>
+            </select>
+          </div>
+          <div class="field"><label for="wa-num">WhatsApp number</label><input id="wa-num" type="tel" inputmode="tel" value="50 123 4567" autocomplete="off"><span class="hint">Without the country code or leading 0.</span></div>
+        </div>
+        <div class="field"><label for="wa-msg">Pre-filled message (optional)</label><textarea id="wa-msg">Hello, I would like to know more about your services.</textarea></div>
+        <p class="hint">The number shown is an example. Replace it with yours.</p>
+      </div>
+      <div class="panel">
+        <h2>Your link</h2>
+        <div class="out" id="wa-out"></div>
+        <div class="actions">
+          <button class="btn btn-primary btn-sm" type="button" id="wa-copy">Copy link</button>
+          <a class="btn btn-ghost btn-sm" id="wa-test" href="#" target="_blank" rel="noopener noreferrer">Test it</a>
+        </div>
+        <h2>Your QR code</h2>
+        <div class="qr-box"><canvas id="wa-qr" width="880" height="880" aria-label="QR code for your WhatsApp link"></canvas></div>
+        <div class="actions"><button class="btn btn-ghost btn-sm" type="button" id="wa-dl">Download QR (PNG)</button></div>
+        <p class="hint">Print-ready at 880 px. Test the code with your phone camera before printing.</p>
+      </div>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Want WhatsApp to bring in more enquiries?</h2><p>We set up click-to-chat ads, auto-replies and landing pages that turn views into conversations.</p></div>
+      <a class="btn btn-primary" href="{{contact}}#book">Book a call</a>
+    </div>
+  </div>
+</section>

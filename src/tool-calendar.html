@@ -1,0 +1,50 @@
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / Content calendar</p>
+    <h1 class="h-display">30-day <em>content calendar</em> generator</h1>
+    <p class="lede">Choose your channels and how often you post. You get a dated plan with a topic and format for every post.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool" style="grid-template-columns:minmax(0,1fr)">
+      <div class="panel no-print">
+        <h2>Your setup</h2>
+        <div class="field"><span class="label">Channels</span>
+          <div class="checks" id="cal-channels">
+            <label><input type="checkbox" value="Instagram" checked> Instagram</label>
+            <label><input type="checkbox" value="LinkedIn" checked> LinkedIn</label>
+            <label><input type="checkbox" value="TikTok"> TikTok</label>
+            <label><input type="checkbox" value="X"> X</label>
+            <label><input type="checkbox" value="Facebook"> Facebook</label>
+            <label><input type="checkbox" value="Snapchat"> Snapchat</label>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="cal-freq">Posts per week, per channel</label>
+            <select id="cal-freq"><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="7">7 (daily)</option></select></div>
+          <div class="field"><label for="cal-start">Start date</label><input id="cal-start" type="date"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="cal-weekend">Days off</label>
+            <select id="cal-weekend"><option value="">Post any day</option><option value="6,0">Skip Sat and Sun (UAE weekend)</option><option value="5,6">Skip Fri and Sat (KSA weekend)</option></select></div>
+          <div class="field"><label for="cal-business">Your business (optional)</label><input id="cal-business" type="text" placeholder="e.g. dental clinic in Dubai"></div>
+        </div>
+        <div class="field"><label for="cal-pillars">Content themes, separated by commas</label><input id="cal-pillars" type="text" value="Educate, Proof, Behind the scenes, Offer"><span class="hint">Themes rotate so your feed is not all sales posts.</span></div>
+        <div class="actions">
+          <button class="btn btn-primary btn-sm" type="button" id="cal-make">Generate plan</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="cal-csv">Download for Excel / Sheets</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="cal-print">Print</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 id="cal-title">Your 30-day plan</h2>
+        <div class="table-wrap"><table><thead><tr><th>Date</th><th>Channel</th><th>Theme</th><th>Format</th><th>Post idea</th></tr></thead><tbody id="cal-body"></tbody></table></div>
+      </div>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Want this plan written, designed and posted?</h2><p>That is our social media service. You approve, we do the rest.</p></div>
+      <a class="btn btn-primary" href="{{contact}}#book">Book a call</a>
+    </div>
+  </div>
+</section>

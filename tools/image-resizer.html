@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social image sizes and resizer | MAYLAYS</title>
+<meta name="description" content="Crop and resize an image to the right size for Instagram, LinkedIn, TikTok, X, Facebook, YouTube and WhatsApp. Runs in your browser.">
+<link rel="canonical" href="https://maylays.com/tools/image-resizer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAYLAYS">
+<meta property="og:title" content="Social image sizes and resizer | MAYLAYS">
+<meta property="og:description" content="Crop and resize an image to the right size for Instagram, LinkedIn, TikTok, X, Facebook, YouTube and WhatsApp. Runs in your browser.">
+<meta property="og:url" content="https://maylays.com/tools/image-resizer.html">
+<meta property="og:image" content="https://maylays.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141416">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141416'/%3E%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23982a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="site-header">
+  <nav class="site-nav wrap" aria-label="Primary">
+    <a class="logo" href="../index.html">MAYLAYS</a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../work/index.html">Work</a></li>
+      <li><a href="../index.html#services">Services</a></li>
+      <li><a href="../tools/index.html" aria-current="page">Free tools</a></li>
+      <li><a href="../about/index.html">About</a></li>
+      <li><a href="../contact/index.html">Contact</a></li>
+      <li class="nav-cta-mobile"><a class="btn btn-primary" href="../contact/index.html#book">Book a call</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta-bar" href="../contact/index.html#book">Book a call</a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / Image resizer</p>
+    <h1 class="h-display">Social image sizes and <em>resizer</em></h1>
+    <p class="lede">Upload an image, pick a platform, adjust the crop and download. Your image never leaves your device.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <h2>Image and size</h2>
+        <div class="field"><label for="rs-file">Your image</label><input id="rs-file" type="file" accept="image/*"><span class="hint">Until you upload one, a sample image is shown.</span></div>
+        <div class="field"><label for="rs-preset">Platform and format</label><select id="rs-preset"></select></div>
+        <div class="field"><label for="rs-zoom">Zoom</label><input id="rs-zoom" type="range" min="100" max="300" value="100"></div>
+        <div class="field-row">
+          <div class="field"><label for="rs-x">Move left / right</label><input id="rs-x" type="range" min="0" max="100" value="50"></div>
+          <div class="field"><label for="rs-y">Move up / down</label><input id="rs-y" type="range" min="0" max="100" value="50"></div>
+        </div>
+        <div class="field"><label for="rs-type">File type</label><select id="rs-type"><option value="image/jpeg">JPG (smaller file, best for photos)</option><option value="image/png">PNG (sharper text and logos)</option></select></div>
+      </div>
+      <div class="panel">
+        <h2 id="rs-title">Preview</h2>
+        <canvas class="preview-canvas" id="rs-canvas" width="1080" height="1080"></canvas>
+        <div class="actions"><button class="btn btn-primary btn-sm" type="button" id="rs-dl">Download image</button></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:24px">
+      <h2>Size guide</h2>
+      <div class="table-wrap"><table><thead><tr><th>Platform</th><th>Format</th><th class="num">Size (px)</th><th class="num">Ratio</th></tr></thead><tbody id="rs-guide"></tbody></table></div>
+      <p class="hint">Platforms change their recommended sizes from time to time. These are widely used safe sizes.</p>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Need a full set of on-brand templates?</h2><p>We design post, story and ad templates your team can reuse.</p></div>
+      <a class="btn btn-primary" href="../contact/index.html#book">Book a call</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html">MAYLAYS</a>
+        <p>Social, web and launches for brands in the Gulf and beyond.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../work/index.html">Work</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Free tools</h4>
+        <ul>
+          <li><a href="../tools/whatsapp-link.html">WhatsApp link + QR</a></li>
+          <li><a href="../tools/content-calendar.html">Content calendar</a></li>
+          <li><a href="../tools/image-resizer.html">Image resizer</a></li>
+          <li><a href="../tools/utm-builder.html">UTM builder</a></li>
+          <li><a href="../tools/roi-calculator.html">ROI calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="#" data-wa="Hi Maylays, I would like to talk about a project.">WhatsApp</a></li>
+          <li><a href="tel:+16196170439">(619) 617-0439</a></li>
+          <li><a href="../contact/index.html#book">Book a call</a></li>
+        </ul>
+        <ul data-socials style="margin-top:9px"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MAYLAYS LLC. All rights reserved.</span>
+      <span>Digital presence, executed with care.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/tools/resizer.js"></script>
+</body>
+</html>

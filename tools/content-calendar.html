@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>30-day content calendar generator | MAYLAYS</title>
+<meta name="description" content="Generate a 30-day social media posting plan by channel and content pillar, then download it as a spreadsheet. Free, no sign-up.">
+<link rel="canonical" href="https://maylays.com/tools/content-calendar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAYLAYS">
+<meta property="og:title" content="30-day content calendar generator | MAYLAYS">
+<meta property="og:description" content="Generate a 30-day social media posting plan by channel and content pillar, then download it as a spreadsheet. Free, no sign-up.">
+<meta property="og:url" content="https://maylays.com/tools/content-calendar.html">
+<meta property="og:image" content="https://maylays.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141416">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141416'/%3E%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23982a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="site-header">
+  <nav class="site-nav wrap" aria-label="Primary">
+    <a class="logo" href="../index.html">MAYLAYS</a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../work/index.html">Work</a></li>
+      <li><a href="../index.html#services">Services</a></li>
+      <li><a href="../tools/index.html" aria-current="page">Free tools</a></li>
+      <li><a href="../about/index.html">About</a></li>
+      <li><a href="../contact/index.html">Contact</a></li>
+      <li class="nav-cta-mobile"><a class="btn btn-primary" href="../contact/index.html#book">Book a call</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta-bar" href="../contact/index.html#book">Book a call</a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / Content calendar</p>
+    <h1 class="h-display">30-day <em>content calendar</em> generator</h1>
+    <p class="lede">Choose your channels and how often you post. You get a dated plan with a topic and format for every post.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool" style="grid-template-columns:minmax(0,1fr)">
+      <div class="panel no-print">
+        <h2>Your setup</h2>
+        <div class="field"><span class="label">Channels</span>
+          <div class="checks" id="cal-channels">
+            <label><input type="checkbox" value="Instagram" checked> Instagram</label>
+            <label><input type="checkbox" value="LinkedIn" checked> LinkedIn</label>
+            <label><input type="checkbox" value="TikTok"> TikTok</label>
+            <label><input type="checkbox" value="X"> X</label>
+            <label><input type="checkbox" value="Facebook"> Facebook</label>
+            <label><input type="checkbox" value="Snapchat"> Snapchat</label>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="cal-freq">Posts per week, per channel</label>
+            <select id="cal-freq"><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="7">7 (daily)</option></select></div>
+          <div class="field"><label for="cal-start">Start date</label><input id="cal-start" type="date"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="cal-weekend">Days off</label>
+            <select id="cal-weekend"><option value="">Post any day</option><option value="6,0">Skip Sat and Sun (UAE weekend)</option><option value="5,6">Skip Fri and Sat (KSA weekend)</option></select></div>
+          <div class="field"><label for="cal-business">Your business (optional)</label><input id="cal-business" type="text" placeholder="e.g. dental clinic in Dubai"></div>
+        </div>
+        <div class="field"><label for="cal-pillars">Content themes, separated by commas</label><input id="cal-pillars" type="text" value="Educate, Proof, Behind the scenes, Offer"><span class="hint">Themes rotate so your feed is not all sales posts.</span></div>
+        <div class="actions">
+          <button class="btn btn-primary btn-sm" type="button" id="cal-make">Generate plan</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="cal-csv">Download for Excel / Sheets</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="cal-print">Print</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 id="cal-title">Your 30-day plan</h2>
+        <div class="table-wrap"><table><thead><tr><th>Date</th><th>Channel</th><th>Theme</th><th>Format</th><th>Post idea</th></tr></thead><tbody id="cal-body"></tbody></table></div>
+      </div>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Want this plan written, designed and posted?</h2><p>That is our social media service. You approve, we do the rest.</p></div>
+      <a class="btn btn-primary" href="../contact/index.html#book">Book a call</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html">MAYLAYS</a>
+        <p>Social, web and launches for brands in the Gulf and beyond.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../work/index.html">Work</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Free tools</h4>
+        <ul>
+          <li><a href="../tools/whatsapp-link.html">WhatsApp link + QR</a></li>
+          <li><a href="../tools/content-calendar.html">Content calendar</a></li>
+          <li><a href="../tools/image-resizer.html">Image resizer</a></li>
+          <li><a href="../tools/utm-builder.html">UTM builder</a></li>
+          <li><a href="../tools/roi-calculator.html">ROI calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="#" data-wa="Hi Maylays, I would like to talk about a project.">WhatsApp</a></li>
+          <li><a href="tel:+16196170439">(619) 617-0439</a></li>
+          <li><a href="../contact/index.html#book">Book a call</a></li>
+        </ul>
+        <ul data-socials style="margin-top:9px"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MAYLAYS LLC. All rights reserved.</span>
+      <span>Digital presence, executed with care.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/tools/calendar.js"></script>
+</body>
+</html>

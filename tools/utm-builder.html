@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UTM link builder | MAYLAYS</title>
+<meta name="description" content="Build campaign tracking links with UTM tags so you can see which posts and ads bring visitors. Free, no sign-up.">
+<link rel="canonical" href="https://maylays.com/tools/utm-builder.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAYLAYS">
+<meta property="og:title" content="UTM link builder | MAYLAYS">
+<meta property="og:description" content="Build campaign tracking links with UTM tags so you can see which posts and ads bring visitors. Free, no sign-up.">
+<meta property="og:url" content="https://maylays.com/tools/utm-builder.html">
+<meta property="og:image" content="https://maylays.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141416">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141416'/%3E%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23982a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="site-header">
+  <nav class="site-nav wrap" aria-label="Primary">
+    <a class="logo" href="../index.html">MAYLAYS</a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../work/index.html">Work</a></li>
+      <li><a href="../index.html#services">Services</a></li>
+      <li><a href="../tools/index.html" aria-current="page">Free tools</a></li>
+      <li><a href="../about/index.html">About</a></li>
+      <li><a href="../contact/index.html">Contact</a></li>
+      <li class="nav-cta-mobile"><a class="btn btn-primary" href="../contact/index.html#book">Book a call</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta-bar" href="../contact/index.html#book">Book a call</a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / UTM builder</p>
+    <h1 class="h-display"><em>UTM link</em> builder</h1>
+    <p class="lede">Add tracking tags to a link so Google Analytics shows exactly which post, ad or email sent each visitor.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <h2>Campaign details</h2>
+        <div class="field"><label for="utm-url">Page you are sending people to</label><input id="utm-url" type="url" value="https://example.com/offer" placeholder="https://yoursite.com/page"></div>
+        <div class="field-row">
+          <div class="field"><label for="utm-source">Source</label><input id="utm-source" type="text" value="instagram" list="utm-sources"><span class="hint">Where the link lives.</span>
+            <datalist id="utm-sources"><option value="instagram"><option value="linkedin"><option value="tiktok"><option value="facebook"><option value="x"><option value="snapchat"><option value="whatsapp"><option value="google"><option value="newsletter"></datalist></div>
+          <div class="field"><label for="utm-medium">Medium</label><input id="utm-medium" type="text" value="social" list="utm-mediums"><span class="hint">The type of traffic.</span>
+            <datalist id="utm-mediums"><option value="social"><option value="paid_social"><option value="cpc"><option value="email"><option value="qr"><option value="referral"></datalist></div>
+        </div>
+        <div class="field"><label for="utm-campaign">Campaign name</label><input id="utm-campaign" type="text" value="ramadan_offer"><span class="hint">Spaces become underscores, everything goes lowercase.</span></div>
+        <div class="field-row">
+          <div class="field"><label for="utm-content">Content (optional)</label><input id="utm-content" type="text" placeholder="e.g. story_video_1"></div>
+          <div class="field"><label for="utm-term">Term (optional)</label><input id="utm-term" type="text" placeholder="paid keyword"></div>
+        </div>
+        <p class="hint">The values shown are examples. Replace them with yours.</p>
+      </div>
+      <div class="panel">
+        <h2>Your tracking link</h2>
+        <div class="out" id="utm-out"></div>
+        <p class="form-status err" id="utm-err" hidden></p>
+        <div class="actions">
+          <button class="btn btn-primary btn-sm" type="button" id="utm-copy">Copy link</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="utm-save">Save to my list</button>
+        </div>
+        <h2>Saved links</h2>
+        <ul class="history" id="utm-history"></ul>
+        <p class="hint" id="utm-empty">Links you save are kept on this device only.</p>
+      </div>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Not sure what your numbers are telling you?</h2><p>We set up tracking and send reports your leadership can read in minutes.</p></div>
+      <a class="btn btn-primary" href="../contact/index.html#book">Book a call</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html">MAYLAYS</a>
+        <p>Social, web and launches for brands in the Gulf and beyond.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../work/index.html">Work</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Free tools</h4>
+        <ul>
+          <li><a href="../tools/whatsapp-link.html">WhatsApp link + QR</a></li>
+          <li><a href="../tools/content-calendar.html">Content calendar</a></li>
+          <li><a href="../tools/image-resizer.html">Image resizer</a></li>
+          <li><a href="../tools/utm-builder.html">UTM builder</a></li>
+          <li><a href="../tools/roi-calculator.html">ROI calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="#" data-wa="Hi Maylays, I would like to talk about a project.">WhatsApp</a></li>
+          <li><a href="tel:+16196170439">(619) 617-0439</a></li>
+          <li><a href="../contact/index.html#book">Book a call</a></li>
+        </ul>
+        <ul data-socials style="margin-top:9px"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MAYLAYS LLC. All rights reserved.</span>
+      <span>Digital presence, executed with care.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/tools/utm.js"></script>
+</body>
+</html>

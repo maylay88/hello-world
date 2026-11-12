@@ -1,0 +1,45 @@
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Free tools</a> / ROI calculator</p>
+    <h1 class="h-display">Ad budget and <em>ROI</em> calculator</h1>
+    <p class="lede">See what an ad budget could bring in before you spend it: clicks, leads, cost per lead and return.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tool">
+      <div class="panel">
+        <h2>Your numbers</h2>
+        <div class="field-row">
+          <div class="field"><label for="roi-cur">Currency</label><select id="roi-cur"><option>AED</option><option>SAR</option><option>USD</option><option>QAR</option><option>KWD</option></select></div>
+          <div class="field"><label for="roi-budget">Monthly ad budget</label><input id="roi-budget" type="number" min="0" step="100" value="10000"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="roi-cpc">Cost per click</label><input id="roi-cpc" type="number" min="0.01" step="0.1" value="4"></div>
+          <div class="field"><label for="roi-lead">Visitors who enquire (%)</label><input id="roi-lead" type="number" min="0" max="100" step="0.5" value="3"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="roi-close">Enquiries that become customers (%)</label><input id="roi-close" type="number" min="0" max="100" step="1" value="10"></div>
+          <div class="field"><label for="roi-value">Average sale value</label><input id="roi-value" type="number" min="0" step="100" value="5000"></div>
+        </div>
+        <p class="hint">These starting numbers are examples, not benchmarks. Use your own from past campaigns for a realistic result.</p>
+      </div>
+      <div class="panel">
+        <h2>What to expect</h2>
+        <div class="stats">
+          <div class="stat"><small>Clicks</small><b id="roi-clicks"></b></div>
+          <div class="stat"><small>Enquiries</small><b id="roi-leads"></b></div>
+          <div class="stat stat--key"><small>Cost per enquiry</small><b id="roi-cpl"></b></div>
+          <div class="stat"><small>New customers</small><b id="roi-cust"></b></div>
+          <div class="stat"><small>Revenue</small><b id="roi-rev"></b></div>
+          <div class="stat stat--key"><small>Return per 1 spent</small><b id="roi-roas"></b></div>
+        </div>
+        <p class="muted" id="roi-verdict"></p>
+      </div>
+    </div>
+    <div class="tool-cta">
+      <div><h2 class="h-card">Want a lower cost per enquiry?</h2><p>Better creative and a faster landing page usually move this number the most. That is what we do.</p></div>
+      <a class="btn btn-primary" href="{{contact}}#book">Book a call</a>
+    </div>
+  </div>
+</section>

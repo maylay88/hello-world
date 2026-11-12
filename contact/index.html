@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | MAYLAYS</title>
+<meta name="description" content="Talk to Maylays: send a brief, book a call, or message us on WhatsApp. We reply within one business day.">
+<link rel="canonical" href="https://maylays.com/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAYLAYS">
+<meta property="og:title" content="Contact | MAYLAYS">
+<meta property="og:description" content="Talk to Maylays: send a brief, book a call, or message us on WhatsApp. We reply within one business day.">
+<meta property="og:url" content="https://maylays.com/contact/">
+<meta property="og:image" content="https://maylays.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141416">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141416'/%3E%3Cpath d='M16 48V16h8l8 13 8-13h8v32h-8V30l-8 12-8-12v18z' fill='%23982a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="site-header">
+  <nav class="site-nav wrap" aria-label="Primary">
+    <a class="logo" href="../index.html">MAYLAYS</a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../work/index.html">Work</a></li>
+      <li><a href="../index.html#services">Services</a></li>
+      <li><a href="../tools/index.html">Free tools</a></li>
+      <li><a href="../about/index.html">About</a></li>
+      <li><a href="../contact/index.html" aria-current="page">Contact</a></li>
+      <li class="nav-cta-mobile"><a class="btn btn-primary" href="../contact/index.html#book">Book a call</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta-bar" href="../contact/index.html#book">Book a call</a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-hero grain">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1 class="h-display">Tell us what you are <em>building.</em></h1>
+    <p class="lede">Send a brief, book a call or message us on WhatsApp. We reply within one business day with next steps.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div class="panel">
+      <h2>Send a brief</h2>
+      <form class="form" id="contact-form" novalidate>
+        <div class="field-row">
+          <div class="field"><label for="cf-name">Full name</label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="cf-email">Work email</label><input id="cf-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="cf-company">Company</label><input id="cf-company" name="company" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="cf-service">What do you need?</label>
+            <select id="cf-service" name="service">
+              <option>Social media management</option><option>Website or landing page</option><option>Creative and content</option>
+              <option>Property and land marketing</option><option>Brand systems</option><option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="cf-timeline">When do you want to start?</label>
+          <select id="cf-timeline" name="timeline"><option>As soon as possible</option><option>Within a month</option><option>In 1 to 3 months</option><option>Just exploring</option></select>
+        </div>
+        <div class="field"><label for="cf-message">About the project</label><textarea id="cf-message" name="message" required placeholder="Your market, goals, and anything we should know."></textarea></div>
+        <button class="btn btn-primary" type="submit" id="contact-submit">Send message</button>
+        <p class="hint" id="contact-note">We only use your details to reply to this enquiry.</p>
+        <p class="form-status" id="contact-status" role="status" aria-live="polite" hidden></p>
+      </form>
+    </div>
+
+    <div class="stack">
+      <div class="panel" id="book">
+        <h2>Book a call</h2>
+        <p class="muted">20 minutes to talk through your brand, your goals and whether we are a fit. No preparation needed.</p>
+        <div class="actions"><a class="btn btn-primary" href="#" data-book>Choose a time</a></div>
+        <p class="hint" id="book-note"></p>
+      </div>
+
+      <div class="contact-list">
+        <a class="contact-item" href="#" data-wa="Hi Maylays, I would like to talk about a project.">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1121 11.5z"/></svg></span>
+          <span><small>WhatsApp</small><b>Message us now</b></span>
+        </a>
+        <a class="contact-item" id="c-gulf" href="#" hidden>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2 1a12 12 0 006 6l1-2 5 2v4a2 2 0 01-2 2A18 18 0 013 6a2 2 0 012-2z"/></svg></span>
+          <span><small>Phone, Gulf</small><b></b></span>
+        </a>
+        <a class="contact-item" id="c-us" href="tel:+16196170439">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2 1a12 12 0 006 6l1-2 5 2v4a2 2 0 01-2 2A18 18 0 013 6a2 2 0 012-2z"/></svg></span>
+          <span><small>Phone, US</small><b>(619) 617-0439</b></span>
+        </a>
+        <a class="contact-item" id="c-email" href="#" hidden>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg></span>
+          <span><small>Email</small><b></b></span>
+        </a>
+      </div>
+
+      <div class="stack" data-socials-wrap hidden>
+        <p class="eyebrow">Follow us</p>
+        <div class="socials" data-socials></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--stone band--tight">
+  <div class="wrap grid grid-3">
+    <div class="stack"><h3 class="h-card">Reply time</h3><p class="muted">Within one business day, usually sooner on WhatsApp.</p></div>
+    <div class="stack"><h3 class="h-card">What happens next</h3><p class="muted">A short discovery call, then a written 90-day plan with a clear price.</p></div>
+    <div class="stack"><h3 class="h-card">Confidential</h3><p class="muted">Your brief stays between us. Many of our clients prefer to stay private, and we respect that.</p></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="../index.html">MAYLAYS</a>
+        <p>Social, web and launches for brands in the Gulf and beyond.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../work/index.html">Work</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Free tools</h4>
+        <ul>
+          <li><a href="../tools/whatsapp-link.html">WhatsApp link + QR</a></li>
+          <li><a href="../tools/content-calendar.html">Content calendar</a></li>
+          <li><a href="../tools/image-resizer.html">Image resizer</a></li>
+          <li><a href="../tools/utm-builder.html">UTM builder</a></li>
+          <li><a href="../tools/roi-calculator.html">ROI calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="#" data-wa="Hi Maylays, I would like to talk about a project.">WhatsApp</a></li>
+          <li><a href="tel:+16196170439">(619) 617-0439</a></li>
+          <li><a href="../contact/index.html#book">Book a call</a></li>
+        </ul>
+        <ul data-socials style="margin-top:9px"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MAYLAYS LLC. All rights reserved.</span>
+      <span>Digital presence, executed with care.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
